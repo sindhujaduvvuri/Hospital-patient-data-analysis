@@ -1,0 +1,151 @@
+Patient_ID,Age,Gender,Diagnosis,Admission_Type,Outcome
+P001,82,Male,Diabetes,Urgent,Referred
+P002,32,Male,Hypertension,Urgent,Recovered
+P003,87,Other,Heart Disease,Emergency,Discharged
+P004,5,Male,Diabetes,Emergency,Under Treatment
+P005,65,Other,Diabetes,Urgent,Under Treatment
+P006,84,Other,Heart Disease,Routine,Under Treatment
+P007,58,Other,Asthma,Emergency,Under Treatment
+P008,90,Female,Asthma,Routine,Under Treatment
+P009,28,Female,Diabetes,Emergency,Discharged
+P010,13,Female,Migraine,Routine,Referred
+P011,6,Other,COVID-19,Urgent,Recovered
+P012,49,Male,Heart Disease,Routine,Referred
+P013,74,Male,Fracture,Emergency,Recovered
+P014,85,Male,Migraine,Routine,Recovered
+P015,30,Male,COVID-19,Routine,Discharged
+P016,82,Female,Hypertension,Routine,Referred
+P017,27,Other,Asthma,Urgent,Recovered
+P018,78,Other,Hypertension,Urgent,Under Treatment
+P019,21,Female,COVID-19,Routine,Under Treatment
+P020,88,Female,Migraine,Emergency,Under Treatment
+P021,5,Female,COVID-19,Routine,Recovered
+P022,28,Other,Fracture,Routine,Under Treatment
+P023,84,Female,COVID-19,Urgent,Discharged
+P024,19,Female,Hypertension,Emergency,Referred
+P025,75,Female,Heart Disease,Routine,Referred
+P026,29,Male,Heart Disease,Routine,Recovered
+P027,7,Male,Hypertension,Urgent,Under Treatment
+P028,88,Female,Heart Disease,Emergency,Discharged
+P029,49,Other,COVID-19,Urgent,Referred
+P030,71,Male,Fracture,Urgent,Recovered
+P031,88,Other,Migraine,Routine,Referred
+P032,15,Female,COVID-19,Emergency,Discharged
+P033,1,Other,Fracture,Routine,Under Treatment
+P034,65,Male,Migraine,Urgent,Referred
+P035,82,Other,Heart Disease,Emergency,Under Treatment
+P036,48,Male,Heart Disease,Urgent,Recovered
+P037,77,Female,COVID-19,Emergency,Recovered
+P038,47,Female,Hypertension,Emergency,Under Treatment
+P039,73,Male,Diabetes,Urgent,Discharged
+P040,9,Other,Migraine,Emergency,Under Treatment
+P041,85,Female,Heart Disease,Emergency,Referred
+P042,68,Other,COVID-19,Emergency,Under Treatment
+P043,40,Female,Fracture,Urgent,Referred
+P044,57,Other,COVID-19,Emergency,Under Treatment
+P045,29,Male,Asthma,Emergency,Under Treatment
+P046,76,Male,Diabetes,Emergency,Recovered
+P047,30,Male,Diabetes,Routine,Recovered
+P048,66,Male,Asthma,Urgent,Discharged
+P049,28,Other,Hypertension,Urgent,Discharged
+P050,32,Female,Migraine,Routine,Under Treatment
+P051,13,Male,Fracture,Routine,Referred
+P052,55,Female,COVID-19,Urgent,Recovered
+P053,87,Other,Fracture,Emergency,Recovered
+P054,52,Other,Asthma,Emergency,Under Treatment
+P055,25,Male,Heart Disease,Routine,Under Treatment
+P056,55,Male,Asthma,Routine,Under Treatment
+P057,10,Female,Migraine,Urgent,Recovered
+P058,7,Other,Heart Disease,Emergency,Recovered
+P059,31,Male,COVID-19,Routine,Discharged
+P060,28,Female,Diabetes,Emergency,Discharged
+P061,1,Female,Asthma,Routine,Referred
+P062,55,Other,Fracture,Urgent,Discharged
+P063,20,Male,Asthma,Emergency,Recovered
+P064,75,Other,Heart Disease,Emergency,Referred
+P065,8,Male,Heart Disease,Routine,Under Treatment
+P066,8,Other,Diabetes,Emergency,Recovered
+P067,77,Male,Fracture,Emergency,Discharged
+P068,16,Other,Hypertension,Urgent,Recovered
+P069,80,Male,COVID-19,Urgent,Referred
+P070,34,Male,Fracture,Urgent,Referred
+P071,31,Female,COVID-19,Emergency,Referred
+P072,59,Female,Migraine,Emergency,Recovered
+P073,59,Other,Heart Disease,Emergency,Recovered
+P074,69,Male,Heart Disease,Routine,Under Treatment
+P075,45,Male,Hypertension,Routine,Referred
+P076,21,Female,Migraine,Urgent,Referred
+P077,79,Other,Heart Disease,Emergency,Referred
+P078,85,Male,Hypertension,Routine,Recovered
+P079,14,Other,Heart Disease,Emergency,Referred
+P080,37,Other,Hypertension,Urgent,Referred
+P081,27,Other,Fracture,Routine,Discharged
+P082,33,Male,Diabetes,Urgent,Discharged
+P083,36,Male,Diabetes,Routine,Under Treatment
+P084,82,Female,Hypertension,Urgent,Discharged
+P085,71,Other,COVID-19,Urgent,Recovered
+P086,15,Male,Fracture,Emergency,Recovered
+P087,48,Other,Heart Disease,Emergency,Discharged
+P088,17,Male,Asthma,Routine,Recovered
+P089,46,Male,Fracture,Emergency,Recovered
+P090,46,Other,Migraine,Routine,Under Treatment
+P091,31,Male,Migraine,Emergency,Discharged
+P092,4,Male,Fracture,Routine,Discharged
+P093,86,Other,Migraine,Emergency,Referred
+P094,21,Other,Diabetes,Routine,Recovered
+P095,61,Male,Hypertension,Routine,Referred
+P096,40,Male,Hypertension,Emergency,Under Treatment
+P097,52,Female,Asthma,Emergency,Referred
+P098,45,Other,Heart Disease,Routine,Referred
+P099,4,Male,Asthma,Emergency,Referred
+P100,5,Male,Heart Disease,Routine,Referred
+P101,41,Female,Heart Disease,Urgent,Recovered
+P102,50,Other,Hypertension,Routine,Recovered
+P103,56,Male,Heart Disease,Urgent,Under Treatment
+P104,47,Female,Diabetes,Urgent,Referred
+P105,80,Female,Fracture,Emergency,Referred
+P106,65,Female,Fracture,Routine,Referred
+P107,52,Other,Asthma,Urgent,Under Treatment
+P108,25,Female,Fracture,Routine,Under Treatment
+P109,79,Other,Asthma,Routine,Recovered
+P110,39,Female,Hypertension,Routine,Referred
+P111,60,Female,COVID-19,Urgent,Under Treatment
+P112,66,Female,Migraine,Urgent,Under Treatment
+P113,85,Male,Asthma,Urgent,Referred
+P114,12,Male,Fracture,Routine,Under Treatment
+P115,26,Male,Diabetes,Emergency,Under Treatment
+P116,61,Other,Migraine,Emergency,Discharged
+P117,54,Other,Heart Disease,Emergency,Discharged
+P118,64,Female,Hypertension,Emergency,Recovered
+P119,14,Female,Hypertension,Emergency,Discharged
+P120,7,Other,Hypertension,Emergency,Discharged
+P121,18,Female,Fracture,Urgent,Referred
+P122,57,Other,Migraine,Urgent,Discharged
+P123,71,Female,Hypertension,Urgent,Discharged
+P124,58,Female,Migraine,Emergency,Referred
+P125,67,Female,Fracture,Emergency,Referred
+P126,57,Male,Fracture,Routine,Under Treatment
+P127,35,Female,Asthma,Urgent,Recovered
+P128,18,Male,Hypertension,Routine,Under Treatment
+P129,28,Male,COVID-19,Routine,Referred
+P130,70,Female,COVID-19,Emergency,Under Treatment
+P131,54,Female,Migraine,Urgent,Recovered
+P132,74,Female,COVID-19,Emergency,Referred
+P133,39,Female,Migraine,Routine,Under Treatment
+P134,63,Male,Asthma,Routine,Discharged
+P135,4,Female,Asthma,Urgent,Discharged
+P136,22,Female,Hypertension,Urgent,Recovered
+P137,51,Other,Heart Disease,Urgent,Recovered
+P138,11,Other,COVID-19,Emergency,Discharged
+P139,24,Male,Asthma,Routine,Referred
+P140,28,Female,Asthma,Routine,Discharged
+P141,36,Female,Asthma,Emergency,Discharged
+P142,3,Other,Heart Disease,Emergency,Referred
+P143,29,Other,Diabetes,Urgent,Recovered
+P144,4,Male,Hypertension,Emergency,Under Treatment
+P145,31,Male,COVID-19,Urgent,Recovered
+P146,73,Male,COVID-19,Urgent,Referred
+P147,48,Male,Heart Disease,Urgent,Recovered
+P148,21,Female,Diabetes,Urgent,Recovered
+P149,40,Other,Fracture,Routine,Discharged
+P150,26,Male,Heart Disease,Urgent,Under Treatment
